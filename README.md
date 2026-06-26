@@ -1,2 +1,2 @@
 # INTERNSHIP
-In plant training at DVC,KTPS,Koderma
+In Plant Training at DVC,KTPS,Koderma
